@@ -1,0 +1,1 @@
+Prikaz enega od načinov komunikacije
